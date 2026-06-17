@@ -1,0 +1,41 @@
+# ===== PyTorch (GPU) =====
+# Install manually matching your CUDA version, e.g.:
+# pip install torch==1.7.1+cu110 -f https://download.pytorch.org/whl/torch_stable.html
+torch>=1.7.1
+torchvision>=0.8.2
+
+# ===== Graph Neural Networks (Stage III) =====
+dgl==0.7.1
+dgllife==0.2.9
+
+# ===== Transformer / NLP (Stage I & II) =====
+transformers==4.6.0
+tokenizers==0.10.3
+huggingface-hub==0.0.8
+pytorch-lightning==1.1.5
+pytorch-fast-transformers==0.4.0
+sacremoses==0.1.1
+datasets==1.6.2
+
+# ===== Chemistry / Biology (Stage I & II) =====
+rdkit>=2022.3.3
+biopython==1.83
+fair-esm==2.0.0
+
+# ===== Data Processing =====
+numpy<1.25
+pandas>=2.0.3
+scipy>=1.10.1
+scikit-learn>=0.24.2
+pyarrow>=17.0.0
+joblib>=1.4.2
+
+# ===== Utilities =====
+pyyaml>=6.0.2
+tqdm>=4.49.0
+regex>=2024.11.6
+requests>=2.32.3
+psutil>=7.1.0
+prefetch_generator==1.0.3
+swifter>=1.4.0
+hyperopt>=0.2.7

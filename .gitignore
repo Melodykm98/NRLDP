@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model checkpoints
+*.pth
+!*vocab*.pth
+*.ckpt
+*.pt
+model_save/
+models_dump/
+checkpoint/
+
+# Precomputed graphs
+*.pkl
+
+# Data (sample files only)
+*.csv
+!*_sample.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Logs
+*.log
+train_result/
+result/
+
+# Temporary
+/tmp/
+tmp/
