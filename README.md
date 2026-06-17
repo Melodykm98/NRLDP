@@ -1,7 +1,7 @@
 # NRLDP — NR Ligand Discovery Platform
 
 A hierarchical computational framework for pan-nuclear receptor (NR) ligand discovery, consisting of three stages:
-![alt text](figure1.png)
+![alt text](frame.png)
 
 | Stage | Task | Method |
 |-------|------|--------|
